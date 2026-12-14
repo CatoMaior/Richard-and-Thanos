@@ -1,0 +1,14 @@
+# Compiled C++ binaries
+BackProp
+CheckPattern
+AddZeros
+SetWeights
+*.o
+*.out
+*.exe
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
